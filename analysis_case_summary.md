@@ -1,4 +1,4 @@
-# Bank Segmentation Analysis
+# Bank Analysis
 
 ## Introduction
 This project explores customer segmentation in banking using simulated Nigerian banking data. By analyzing transaction patterns and account activity, the aim is to identify valuable customer segments, detect dormant accounts, and support data-driven marketing strategies.  
