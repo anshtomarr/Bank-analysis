@@ -66,8 +66,3 @@ Uncovers the top spending customer in each city to help with targeted relationsh
 
 ---
 
-## 🔗 Connect With Me
-
-- LinkedIn: www.linkedin.com/in/durueke-franklin
-- Portfolio: https://franklinanalytics.github.io/portfolio
-
